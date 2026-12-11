@@ -1,19 +1,17 @@
 name: Update profile
 
-# Rebuilds assets/snake/contribution-snake.svg and assets/activity.svg.
-# No third-party actions, no secrets: it reads your public contribution calendar and uses the
-# built-in GITHUB_TOKEN for repo/language data.
-#
+# Rebuilds assets/ui/*.svg daily so the numbers (contributions, streaks,
+# followers, repos) and the activity heatmap stay live.
 # One-time setup: Settings > Actions > General > Workflow permissions > "Read and write permissions".
 
 on:
   schedule:
     - cron: "0 2 * * *"      # daily, 02:00 UTC
-  workflow_dispatch: {}       # Actions tab > Update profile > Run workflow
+  workflow_dispatch: {}
   push:
     paths:
-      - "scripts/build_activity.py"
-      - "scripts/svgkit.py"
+      - "scripts/build_readme.py"
+      - "scripts/icons.json"
 
 permissions:
   contents: write
@@ -27,25 +25,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Build snake + activity
+      - name: Build README panels
         env:
           PROFILE_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/build_activity.py
-
+        run: python scripts/build_readme.py
       - name: Commit if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/snake assets/activity.svg
-          if git diff --cached --quiet; then
-            echo "No changes."
-          else
-            git commit -m "chore: refresh snake + activity [skip ci]"
-            git push
-          fi
+          git add assets/ui
+          if git diff --cached --quiet; then echo "No changes."; else
+            git commit -m "chore: refresh README panels [skip ci]" && git push; fi
