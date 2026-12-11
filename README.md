@@ -14,7 +14,7 @@
 
 ---
 
-**BENGALURU —** Ahmed Hussain Khan, known on the wire as **Ah Khan** and **Ra9**, builds software at [NAFROK](https://www.nafrok.com) and autonomous systems at [AIxRobo](https://www.aixrobo.com). He wrote his first line of code at 16, with no roadmap. Since then: **30+** client websites delivered, **2** labs running, **2,263** contributions this year.
+**BENGALURU —** Ahmed Hussain Khan, known on the wire as **Ah Khan** and **Ra9**, builds software at [NAFROK](https://www.nafrok.com) and autonomous systems at [AIxRobo](https://www.aixrobo.com). He wrote his first line of code at 16, with no roadmap. Since then: **30+** client Software delivered, **2** labs running, **2,263** contributions this year.
 
 ## Front page
 
