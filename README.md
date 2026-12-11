@@ -1,99 +1,164 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Ahmed Hussain Khan (Ah Khan, Ra9): full-stack developer, AI/ML engineer and robotics engineer in Bengaluru, India" />
+
+<img src="./assets/masthead.gif" width="100%" alt="Pixel-art night scene: a developer asleep at a desk lit by a glowing monitor" />
+
+<sub>VOL. 2026 · No. 2,263 · BENGALURU · GITHUB.COM/AHKHAN-NAFROK</sub>
+
+# The A.H. Khan Times
+
+<sub><b>SOFTWARE ENGINEER · AI & ROBOTICS</b> · ALL THE CODE THAT'S FIT TO SHIP</sub>
+
+<sub>IN THIS EDITION — <a href="#front-page">Front page</a> · <a href="#the-labs">The labs</a> · <a href="#markets">Markets</a> · <a href="#metro">Metro</a> · <a href="#classifieds">Classifieds</a></sub>
+
 </div>
 
-<h1 align="center">Ahmed Hussain Khan (Ah Khan / Ra9)</h1>
+---
 
-<h3 align="center">Full-Stack Developer · AI/ML Engineer · Robotics Engineer · Bengaluru (Bangalore), India</h3>
+**BENGALURU —** Ahmed Hussain Khan, known on the wire as **Ah Khan** and **Ra9**, builds software at [NAFROK](https://www.nafrok.com) and autonomous systems at [AIxRobo](https://www.aixrobo.com). He wrote his first line of code at 16, with no roadmap. Since then: **30+** client websites delivered, **2** labs running, **2,263** contributions this year.
+
+## Front page
+
+<table>
+<tr>
+<td width="64%" valign="top">
+
+<sub>LEAD STORY · CIVIC AI</sub>
+
+### A citizen's guide to the RTI, rebuilt with AI
+
+**[GoV-RTI-AI-dev](https://github.com/ahkhan-nafrok/GoV-RTI-AI-dev)** puts an AI guidance layer around India's Central Government RTI process. It helps a citizen decide whether RTI is the right tool, finds the right public authority, checks the request, and explains the reply once it arrives. Filing still happens on the official portal; this product is the understanding layer around it.
+
+<sub>Next.js · TypeScript · Drizzle · 337 commits</sub>
+
+</td>
+<td width="36%" valign="top">
+
+<sub>BY THE NUMBERS</sub>
+
+Repositories &nbsp;<b>25</b><br/>
+Contributions &nbsp;<b>2,263</b><br/>
+Longest streak &nbsp;<b>18 days</b><br/>
+Client sites shipped &nbsp;<b>30+</b><br/>
+Labs running &nbsp;<b>2</b><br/>
+Followers &nbsp;<b>42</b>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>AGENTS</sub>
+
+#### Agentic Engine
+Four engines that research, write, optimise and audit articles, each held for human approval. AI does the language work; code decides when anything moves forward.
+
+<sub>[design](https://github.com/ahkhan-nafrok/Agentic-engine) · [build](https://github.com/ahkhan-nafrok/nafrok-blog-engine) · Next.js · Inngest · MongoDB · Zod</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>DEV TOOLS</sub>
+
+#### GITSTREAK
+A Chrome extension that turns GitHub into a personal dashboard: contribution streaks, a tracked-repo board and XP progression. 44 tests, plus one that fails the build if the docs drift from the code.
+
+<sub>[repo](https://github.com/ahkhan-nafrok/GitxStreak-experiement-version) · Manifest V3 · JavaScript · 342 commits</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>IN PRODUCTION</sub>
+
+#### AML Motors technician system
+Performance and incentive tracking across a multi-branch Ashok Leyland service network, with role-based access, attendance and an incentive engine. Built for a paying client and running live.
+
+<sub>[repo](https://github.com/ahkhan-nafrok/AML-Technician-Main) · React · Express · MongoDB · JWT</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>OPEN SOURCE</sub>
+
+#### SEO Analyzer
+Scrapes a site, scores it out of 100 across 30+ factors, and has Gemini rewrite the title, meta description and content plan.
+
+<sub>[repo](https://github.com/ahkhan-nafrok/SEO_OpenSource-Projects) · Python · Gemini</sub>
+
+</td>
+</tr>
+</table>
+
+<sub><b>IN BRIEF —</b> <a href="https://github.com/ahkhan-nafrok/DPDP-Project">DPDP Compliance Centre</a> tracks obligations under India's data protection act, with risk scores and AI recommendations · <a href="https://github.com/ahkhan-nafrok/Early-Warning-Systems">Early Warning System</a> generates ML-backed PDF alerts for floods, earthquakes and heatwaves · <a href="https://github.com/ahkhan-nafrok/AI-Research-_papers">Research papers</a> on LLM ROI, published version by version.</sub>
+
+## The labs
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [NAFROK](https://www.nafrok.com)
+<sub>SOFTWARE LAB · EST. 2024</sub>
+
+Production software and full-stack web applications for businesses, delivered at fixed prices on fixed timelines. 30+ client builds, including [SlateBooks](https://www.slatebooks.in) and [Gopal Pet Shop](https://www.gopalpetshop.com).
+
+</td>
+<td width="50%" valign="top">
+
+#### [AIxRobo](https://www.aixrobo.com)
+<sub>AI & ROBOTICS RESEARCH LAB</sub>
+
+**AIxDrone** fuses LiDAR, GPS and IMU data for flight where GPS alone isn't enough. **AIxRescue** is a disaster-intelligence dashboard built on satellite imagery and anomaly detection. Plus research into LLMs and physical intelligence.
+
+</td>
+</tr>
+</table>
+
+## Markets
+
+<table>
+<tr><td><sub>LANGUAGES</sub></td><td>Python · TypeScript · JavaScript · C++ · Kotlin</td></tr>
+<tr><td><sub>FRONTEND</sub></td><td>Next.js · React · Tailwind CSS · React Native</td></tr>
+<tr><td><sub>BACKEND & DATA</sub></td><td>Node.js · Express · FastAPI · MongoDB · PostgreSQL · Redis</td></tr>
+<tr><td><sub>AI & AGENTS</sub></td><td>PyTorch · TensorFlow · OpenCV · LLM APIs · Inngest</td></tr>
+<tr><td><sub>HARDWARE</sub></td><td>Raspberry Pi · Arduino · ROS</td></tr>
+<tr><td><sub>OPERATIONS</sub></td><td>Docker · Linux · Git · Vercel · Render</td></tr>
+</table>
 
 <p align="center">
-Ahmed Hussain Khan, known online as <strong>Ah Khan</strong> and <strong>Ra9</strong>, is a full-stack developer and AI/ML and robotics engineer based in Bengaluru, India. He founded and runs <a href="https://www.nafrok.com">NAFROK</a>, a next-gen web development lab, and <a href="https://www.aixrobo.com">AIxRobo</a>, a next-gen AI and robotics research lab. He has shipped 30+ production systems, and his research focuses on autonomous machines that navigate hostile, GPS-denied environments using computer vision and onboard AI.
+  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,kotlin,nextjs,react,tailwind,nodejs,express,fastapi,mongodb,postgres,redis,pytorch,tensorflow,opencv,raspberrypi,arduino,docker,linux,git,vercel&perline=12&theme=dark" alt="Tech stack icons" />
 </p>
 
-<br/>
+## Metro
 
-<div align="center">
+<p align="center">
+  <img src="./assets/metro-map.svg" width="100%" alt="Repositories drawn as a metro map, one line per language" />
+</p>
 
-<a href="https://ahkhan.online" title="Ah Khan portfolio website"><img src="https://img.shields.io/badge/Portfolio-14171a?style=for-the-badge&logo=firefox&logoColor=c9ced3" alt="Ah Khan developer portfolio website" /></a>
-<a href="https://www.nafrok.com" title="NAFROK web development lab"><img src="https://img.shields.io/badge/Nafrok-14171a?style=for-the-badge&logo=framer&logoColor=c9ced3" alt="NAFROK web development lab website" /></a>
-<a href="https://www.aixrobo.com" title="AIxRobo AI and robotics research lab"><img src="https://img.shields.io/badge/AIxRobo-14171a?style=for-the-badge&logo=robotframework&logoColor=c9ced3" alt="AIxRobo AI and robotics research lab website" /></a>
-<a href="https://linkedin.com/in/ahmedhussainkhan" title="Ahmed Hussain Khan on LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-14171a?style=for-the-badge&logo=linkedin&logoColor=c9ced3" alt="Ahmed Hussain Khan LinkedIn profile" /></a>
-<a href="mailto:ahkhan.nafrok@gmail.com" title="Email Ah Khan"><img src="https://img.shields.io/badge/Email-14171a?style=for-the-badge&logo=gmail&logoColor=c9ced3" alt="Email Ah Khan" /></a>
-<a href="https://twitter.com/AHMEDAlp15" title="Ah Khan on X (Twitter)"><img src="https://img.shields.io/badge/X-14171a?style=for-the-badge&logo=x&logoColor=c9ced3" alt="Ah Khan on X (Twitter)" /></a>
+## Activity forecast
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ahkhan-nafrok&theme=github-dark" alt="ahkhan-nafrok contribution activity" />
+</p>
 
-<br/>
+## Editorial
 
-```yaml
-whoami:      Ah Khan (Ra9), Ahmed Hussain Khan
-roles:       Full-Stack Developer, AI/ML Engineer, Robotics Engineer
-location:    Bengaluru (Bangalore), Karnataka, India
-origin:      Started coding at 16 with JavaScript and CSS. No roadmap, just curiosity.
-running:     2 major next-gen labs, NAFROK (web) and AIxRobo (AI + robotics)
-shipped:     30+ production systems
-research:    autonomous machines navigating hostile, GPS-denied environments
-core_stack:  Python, TypeScript, Next.js, React, Node.js, FastAPI, PyTorch, TensorFlow, OpenCV
-```
+> I started at 16 with HTML, CSS and JavaScript and no idea where it would lead. Today I ship software to paying clients and build AI that leaves the screen. One rule runs through all of it: **code does the predictable work, AI does the language.**
+>
+> — A.H. Khan
 
-<div align="center">
-  <img src="./assets/stats-strip.svg" width="100%" alt="Career highlights of full-stack and AI/ML developer Ah Khan: 30+ production systems shipped, 2 next-gen labs running, started coding at 16, 0 GPS required for autonomy" />
-</div>
+---
 
-## Labs
+<div align="center" id="classifieds">
 
-<div align="center">
-  <a href="https://www.nafrok.com"><img src="./assets/labs.svg" width="100%" alt="Labs run by Ah Khan: NAFROK, a next-gen web development lab, and AIxRobo, a next-gen AI and robotics research lab" /></a>
-</div>
+<sub><b>CLASSIFIEDS —</b> WANTED: collaborators on agents, autonomy and civic tech. Apply within.</sub>
 
-- **[NAFROK](https://www.nafrok.com)**: web development lab building production websites and full-stack web applications with Next.js, React and Node.js.
-- **[AIxRobo](https://www.aixrobo.com)**: AI and robotics research lab working on autonomous drones, rescue robotics, computer vision and GPS-denied navigation.
+<sub><a href="https://ahmedhussainkhan.me">Portfolio</a> · <a href="https://www.nafrok.com">NAFROK</a> · <a href="https://www.aixrobo.com">AIxRobo</a> · <a href="https://linkedin.com/in/ahmedhussainkhan">LinkedIn</a> · <a href="mailto:ahkhan.nafrok@gmail.com">Email</a> · <a href="https://twitter.com/AHMEDAlp15">X</a></sub>
 
-## Projects
+<sub>Masthead illustration by Kirokaze · Heatmap by GitSkins</sub>
 
-<div align="center">
-  <img src="./assets/projects.svg" width="100%" alt="Projects by Ah Khan: AIxDrone autonomous drone, AIxRescue rescue robotics, SlateBooks e-commerce platform, Retail Joints retail software" />
-</div>
-
-<!-- VERIFY each description below. Written from project names only. -->
-
-- **AIxDrone**: autonomous drone navigation and computer vision research (Python, OpenCV, PyTorch).
-- **AIxRescue**: AI-assisted search and rescue robotics for hostile environments.
-- **SlateBooks**: MERN-stack e-commerce platform (MongoDB, Express, React, Node.js).
-- **Retail Joints**: retail management software for stores and outlets.
-
-## Tech stack
-
-<div align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack of Ah Khan. Languages: Python, JavaScript, TypeScript, C++, Kotlin. Frontend and mobile: Next.js, React, Tailwind CSS, Android Studio. Backend and data: Node.js, FastAPI, MongoDB, PostgreSQL, Redis. AI and robotics: TensorFlow, PyTorch, OpenCV, Raspberry Pi, Arduino. DevOps and tools: Docker, Linux, Git, Vercel, Figma." />
-</div>
-
-- **Languages:** Python, JavaScript, TypeScript, C++, Kotlin
-- **Frontend and mobile:** Next.js, React, Tailwind CSS, Android Studio
-- **Backend and data:** Node.js, FastAPI, MongoDB, PostgreSQL, Redis
-- **AI and robotics:** TensorFlow, PyTorch, OpenCV, Raspberry Pi, Arduino
-- **DevOps and tools:** Docker, Linux, Git, Vercel, Figma
-
-## Focus areas
-
-Full-stack web development, machine learning and deep learning, computer vision, autonomous drones, search and rescue robotics, embedded systems on Raspberry Pi and Arduino, and GPS-denied navigation.
-
-## GitHub activity
-
-<div align="center">
-  <img src="./assets/activity.svg" width="100%" alt="GitHub activity and programming language breakdown for Ah Khan (Ra9)" />
-</div>
-
-<div align="center">
-  <img src="./assets/snake/contribution-snake.svg" width="100%" alt="Animated GitHub contribution graph for Ah Khan (Ra9)" />
-</div>
-
-## Contact
-
-<div align="center">
-  <img src="./assets/dividers/connect.svg" width="100%" alt="Contact Ah Khan: open to collaboration on full-stack, AI/ML and robotics projects" />
-</div>
-
-<div align="center">
-<sub><a href="mailto:ahkhan.nafrok@gmail.com">ahkhan.nafrok@gmail.com</a> &nbsp;//&nbsp; Bengaluru (Bangalore), India &nbsp;//&nbsp; <a href="https://ahkhan.online">ahkhan.online</a></sub>
 </div>
